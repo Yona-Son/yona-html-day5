@@ -1,0 +1,176 @@
+/* 공통레이아웃 */
+h1 {
+    font-size: 40px;
+    width: 300px;
+    text-align: center;
+    margin: 10px 0;
+    font-weight: bold;
+    color: palevioletred;
+}
+
+.box {
+    width: 200px;
+    height: 200px;
+    background: powderblue;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: darkcyan;
+}
+
+/* mission01 */
+.mission01 .box-container {
+    display: flex;
+    justify-content: space-between;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+
+.mission01 .box-right {
+    display: flex;
+}
+
+.mission01 .box.a {
+    border-radius: 20px 0 0 20px;
+}
+
+.mission01 .box.c {
+    margin-left: 10px;
+    border-radius: 0px 20px 20px 0px;
+}
+
+/* mission02 */
+.mission02 .box-container {
+    display: flex;
+    flex-direction: column;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+
+.mission02 .box-wrap.b {
+    display: flex;
+     justify-content: center;
+}
+
+.mission02 .box-wrap.c {
+    display: flex;
+     justify-content: flex-end;
+}
+
+.mission02 .box.a {
+    border-radius: 20px 0px 00px 0px;
+}
+.mission02 .box.c {
+    border-radius: 0px 0px 20px 0px;
+}
+
+/* mission03*/
+.mission03 .box-container {
+    display: flex;
+    justify-content: center;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+    margin: 20px 20px;
+}
+
+.mission03 .box.a {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    background: cadetblue;
+    margin-top: 30px;
+    color: aliceblue;
+    justify-content: flex-start;
+    align-items:baseline;
+}
+
+.mission03 .box.b {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    width: 150px;
+    height: 150px;
+    background: powderblue;
+    justify-content: flex-start;
+    align-items:baseline;
+}
+
+/* mission04 */
+.mission04 .box-container {
+    height: 300px;
+    display: flex;
+    margin: 20px 20px;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+}
+
+.mission04 .box.a {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background: cadetblue;
+    color: aliceblue;
+    justify-content: flex-end;
+    align-items:baseline;
+     border-radius: 20px 0px 0px 0px;
+}
+
+.mission04 .box.b {
+    position: absolute;
+    top: 100%;
+    left: 100%;
+    transform: translate(-50%,-50%);
+    width: 200px;
+    height: 200px;
+    background: powderblue;
+    justify-content: flex-start;
+    align-items:baseline;
+}
+
+/* mission05 */
+.mission05 .box-container {
+    height: 500px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-end;
+    margin: 20px 20px;
+    border: 1px solid hotpink;
+    border-radius: 20px;
+}
+
+.mission05 .box.a {
+    position: relative;
+    width: 800px;
+    height: 300px;
+    background: cadetblue;
+    color: aliceblue;
+    justify-content: flex-start;
+    align-items:flex-start;
+     border-radius: 0px 0px 20px 0px;
+}
+
+.mission05 .box.b {
+    position: absolute;
+    bottom: 0%;
+    left: 0%;
+    width: 200px;
+    height: 200px;
+    background: powderblue;
+    justify-content: flex-start;
+    align-items:baseline;
+}
+
+.mission05 .box.c {
+    position: absolute;
+    top: 0%;
+    right: 0%;
+    width: 200px;
+    height: 200px;
+    background: powderblue;
+    justify-content: flex-start;
+    align-items:baseline;
+}
